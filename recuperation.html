@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mot de passe oublié - ILSI Wallet</title>
+    <link rel="stylesheet" href="recuperation.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <div class="carte">
+
+            <div class="logo">
+                ILSI <span>WALLET.</span>
+            </div>
+
+            <div class="icone">🔐</div>
+
+            <h1>Mot de passe oublié ?</h1>
+
+            <p class="description">
+                Pas de panique ! Entrez votre adresse email
+                pour récupérer l'accès à votre compte.
+            </p>
+
+            <form id="form-email">
+
+                <div class="champ">
+                    <label for="email">Adresse email</label>
+
+                    <input type="email" id="email"
+                        placeholder="exemple@ilsi.ma" required>
+                </div>
+
+                <button type="submit">
+                    Vérifier mon email →
+                </button>
+
+            </form>
+
+            <form id="form-nouveau-mdp" style="display:none;">
+
+                <div class="champ">
+                    <label for="nouveau-mdp">Nouveau mot de passe</label>
+
+                    <input type="password" id="nouveau-mdp"
+                        placeholder="Nouveau mot de passe" required>
+                </div>
+
+                <div class="champ">
+                    <label for="confirmation">Confirmer le mot de passe</label>
+
+                    <input type="password" id="confirmation"
+                        placeholder="Confirmer le mot de passe" required>
+                </div>
+
+                <button type="submit">
+                    Modifier mon mot de passe →
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <div class="retour">
+                <a href="index.html">← Retour à la connexion</a>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="../Controllor/recuperation.js"></script>
+
+</body>
+</html>
